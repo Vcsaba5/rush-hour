@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- A parancssoros felületet nem zavarjuk naplóüzenetekkel: minden a logs/rushhour.log fájlba megy. -->
+    <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/rushhour.log</file>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{20} - %msg%n</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <root level="DEBUG">
+        <appender-ref ref="FILE"/>
+    </root>
+</configuration>

@@ -1,0 +1,12 @@
+# Rush Hour pálya (6 sor, 12 oszlop)
+# '.' = üres mező, A-Z = jármű. A jármű hossza és tájolása a rácsból adódik.
+# Az utolsó két sor a játékosok célja: <játékos> <céljármű> <kijárat iránya>
+6 12
+..C..EE.....
+..C.........
+AA.D....F...
+...D....FBB.
+.GGD....F..H
+.....II....H
+HUMAN A RIGHT
+MACHINE B LEFT
